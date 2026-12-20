@@ -21,7 +21,6 @@ class Solution {
         int left = maxDepth(root.left);
         int right = maxDepth(root.right);
         int ans = Math.max(left, right);
-
         return ans + 1;
     }
 }
