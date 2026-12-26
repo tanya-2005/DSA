@@ -26,7 +26,7 @@ class Solution {
 
     public void inorder(TreeNode root, int k){
 
-        if(root == null){
+        if(root == null || count >= k){
             return;
         }
 
