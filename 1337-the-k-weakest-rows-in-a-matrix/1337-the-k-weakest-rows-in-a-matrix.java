@@ -25,6 +25,7 @@ class Solution {
             int count = 0;
             for(int j = 0; j < mat[i].length; j++){
                 if(mat[i][j] == 1) count++;
+                else break;
             }
 
             pq.add(new Row(count, i));
